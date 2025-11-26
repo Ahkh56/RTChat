@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "909524336922",
+    "project_id": "rt-chat-2ad31",
+    "storage_bucket": "rt-chat-2ad31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909524336922:android:ce34ed6146c5627fd36ca3",
+        "android_client_info": {
+          "package_name": "com.genesis.rtchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5PG7pxFm9pVjV5I3eitKfi8Ws5oHhKWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
